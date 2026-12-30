@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="left_panel"          type="id"/>
+    <item name="right_panel"         type="id"/>
+    <item name="fragment_container"  type="id"/>
+    <item name="drawer_content"      type="id"/>
+    <item name="cut"                 type="id"/>
+</resources>
