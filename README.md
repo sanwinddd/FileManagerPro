@@ -36,13 +36,25 @@
 - Android Studio Hedgehog 2023.1.1+
 - JDK 17+
 - Android SDK 34
-- Gradle 8.2
+- Gradle 8.4（项目已自带 Gradle Wrapper，首次运行会自动下载，无需单独安装）
 
 ### 导入步骤
 1. 在 Android Studio 中选择 **Open** → 选择本项目根目录
 2. 等待 Gradle sync 完成（会自动下载依赖）
 3. 连接 Android 7.0+ 设备或模拟器
 4. 点击 **Run** (▶)
+
+### 命令行构建
+
+```powershell
+# Windows
+.\gradlew.bat assembleDebug
+
+# macOS / Linux
+./gradlew assembleDebug
+```
+
+构建产物位于 `app/build/outputs/apk/debug/app-debug.apk`。
 
 ### 权限说明
 - **Android 11+**: 需要授予"管理所有文件"权限（`MANAGE_EXTERNAL_STORAGE`），应用启动时会引导用户前往系统设置授权
